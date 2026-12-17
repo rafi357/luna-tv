@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- Generic moon/play placeholder; no Amazon artwork. -->
+    <path android:fillColor="#7DE2FF"
+        android:pathData="M66,28A28,28 0,1 0,77 70A24,24 0,0 1,66 28Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M53,43L53,65L70,54Z" />
+</vector>
