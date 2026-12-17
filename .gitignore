@@ -1,0 +1,9 @@
+# Machine-specific SDK path and generated output
+local.properties
+.gradle/
+.kotlin/
+**/build/
+.idea/
+*.iml
+*.jks
+*.keystore
